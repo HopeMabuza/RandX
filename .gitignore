@@ -1,0 +1,44 @@
+# Secrets (Paystack, Resend, JWT, database)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Tests
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Generated Prisma client (if you output it into the project)
+generated/
+
+# Logs
+*.log
+
+# Caches
+.cache/
+.eslintcache
+.vite/
+
+# Local database data
+pgdata/
+
+# Editor and OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
